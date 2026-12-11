@@ -62,6 +62,9 @@
         };
       });
 
-      formatter = forAllSystems (pkgs: pkgs.nixfmt-tree);
+      # The fixtures are malformed on purpose
+      formatter = forAllSystems (
+        pkgs: pkgs.nixfmt-tree.override { settings.global.excludes = [ "tests/fixtures/*" ]; }
+      );
     };
 }
