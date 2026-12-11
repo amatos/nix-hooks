@@ -10,8 +10,10 @@
   markdownlint = {
     enable = true;
     settings.configuration = {
-      # Line length is a wrapping preference, not an error.
+      # Line length and table pipe alignment are formatting preferences, not
+      # errors.
       MD013 = false;
+      MD060 = false;
     };
   };
 

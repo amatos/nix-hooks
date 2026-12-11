@@ -10,7 +10,7 @@ One pre-commit hook set for my Nix flakes, built on
 | nixfmt | Nix formatting (RFC 166) |
 | statix | Nix anti-patterns; reads `statix.toml` from the repo root |
 | deadnix | unused Nix bindings and arguments |
-| markdownlint | Markdown style; line length (MD013) is off |
+| markdownlint | Markdown style; line length (MD013) and table alignment (MD060) are off |
 | check-merge-conflicts | conflict markers left behind while a merge is in progress |
 | check-added-large-files | files over 500 KB |
 | check-case-conflicts | names that collide on case-insensitive file systems |
